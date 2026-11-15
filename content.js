@@ -644,3 +644,29 @@ Maybe memory is as real as the present. And no one we have ever loved is truly g
   }
 
 ];
+
+
+const paulasPoems = [
+  {
+    title: "Poem title",
+    text: `First line of the poem
+Second line of the poem
+Third line of the poem
+
+A new stanza begins here
+And continues on this line
+
+The final stanza.`,
+    author: "Paula Coonerty",
+    backstory: `MAYBE WE LET THIS SPEAK FOR ITSELF? I.E. NO BACKSTORY ETC`
+  },
+
+  {
+    title: "Another poem",
+    text: `The opening lines go here.
+
+And the next stanza goes here.`,
+    author: "Paula Coonerty",
+    backstory: `MAYBE WE LET THIS SPEAK FOR ITSELF? I.E. NO BACKSTORY ETC`
+  }
+];

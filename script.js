@@ -1,3 +1,34 @@
+// header 
+
+
+const menuToggle = document.querySelector('.menu-toggle');
+const navigation = document.querySelector('#main-navigation');
+
+menuToggle.addEventListener('click', () => {
+  const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+
+  menuToggle.setAttribute('aria-expanded', !isOpen);
+  menuToggle.setAttribute(
+    'aria-label',
+    isOpen ? 'Open navigation menu' : 'Close navigation menu'
+  );
+
+  navigation.classList.toggle('is-open');
+});
+
+// Close the menu after selecting a page
+navigation.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    navigation.classList.remove('is-open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.setAttribute('aria-label', 'Open navigation menu');
+  });
+});
+
+
+
+// MUSIC
+
 const musicList = document.querySelector("#music-list");
 
 function createSongElement(song) {
@@ -317,4 +348,44 @@ if (
   });
 
   showPhoto(0);
+}
+
+// Paula's poetry
+
+
+const paulasPoetryList = document.querySelector("#paulas-poetry-list");
+
+if (paulasPoetryList) {
+  paulasPoems.forEach((poem) => {
+    const article = document.createElement("article");
+    article.className = "poem";
+
+    article.innerHTML = `
+      <div class="poem-main">
+        <h3>${escapeHtml(poem.title)}</h3>
+
+        <div class="poem-text">
+          ${formatPoem(poem.text)}
+        </div>
+
+        ${poem.author
+        ? `<!--<p class="byline">— ${escapeHtml(poem.author)}</p>-->`
+        : ""
+      }
+      </div>
+       ${poem.backstory
+        ? `
+          <div class="poem-backstory">
+            <!-- <h3>Backstory</h3> -->
+            <div class="backstory-text">
+              ${formatPoem(poem.backstory)}
+            </div>
+          </div>
+        `
+        : ""
+      }
+    `;
+
+    paulasPoetryList.appendChild(article);
+  });
 }

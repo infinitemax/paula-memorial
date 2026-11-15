@@ -61,6 +61,8 @@ a:hover {
   max-width: var(--narrow-width);
 }
 
+
+
 /* Header and navigation */
 
 .site-header {
@@ -89,10 +91,13 @@ a:hover {
   font-size: 1.65rem;
 }
 
-nav {
+/* Desktop navigation */
+
+.header-inner nav {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 24px;
+  gap: 1.5rem;
   font-size: 0.9rem;
 }
 
@@ -105,6 +110,73 @@ nav a {
 nav a:hover,
 nav a:focus-visible {
   color: var(--pink);
+}
+
+/* Hamburger button - hidden on desktop */
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  margin: 2px 0;
+  background: currentColor;
+  border-radius: 3px;
+  color: #E5007D;
+}
+
+/* Mobile navigation */
+
+@media (max-width: 700px) {
+  .header-inner {
+    position: relative;
+    flex-wrap: nowrap;
+    align-items: center;
+    min-height: 76px;
+  }
+
+  .site-title {
+    display: flex;
+    align-items: center;
+    height: 76px;
+  }
+
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 76px;
+  }
+
+  .header-inner nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.25rem;
+    background: var(--background);
+    border: 1px solid var(--line);
+    border-top: none;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    z-index: 20;
+  }
+
+  .header-inner nav.is-open {
+    display: flex;
+  }
 }
 
 /* Intro / hero */

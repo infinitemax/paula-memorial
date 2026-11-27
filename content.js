@@ -645,28 +645,211 @@ Maybe memory is as real as the present. And no one we have ever loved is truly g
 
 ];
 
+const paulaPoemsCategories = [
+  {
+    id: "end-suite",
+    title: "End Suite",
+    description: ""
+  },
+  {
+    id: "hospice-stages",
+    title: "Hospice: Stages",
+    description: ""
+  },
+]
+
 
 const paulasPoems = [
   {
-    title: "Poem title",
-    text: `First line of the poem
-Second line of the poem
-Third line of the poem
+    title: "Hospital: Senses",
+    text: `I <u>taste</u> the treats you cut for me, 
+I <u>see</u> you, anxiously watching me, 
+I <u>hear</u> you, interrupting me, 
+<i>as no one else</i>;
 
-A new stanza begins here
-And continues on this line
-
-The final stanza.`,
-    author: "Paula Coonerty",
-    backstory: `MAYBE WE LET THIS SPEAK FOR ITSELF? I.E. NO BACKSTORY ETC`
+I <u>touch</u> you, 
+kiss the softness of your face:
+I <u>inhale</u> your forehead (exquisite smell);
+<i>I know love</i>.
+`,
+    author: "",
+    backstory: `Written in Bristol Haematology and Oncology Centre after my admission for treatment of Thrombotic Thrombocytopenic Purpura (TTP) which is a chronic, life-threatening, blood clotting disorder, likely caused by my immunotherapy treatment for my ovarian cancer. I hope it captures the intensity of connection between us, each with our own anxieties played out on the smallest and most prosaic of scales. Still, the continuities of love are always being deepened and developed, familiar yet new, quotidian yet novel.`,
+    category: "end-suite"
   },
 
   {
-    title: "Another poem",
-    text: `The opening lines go here.
+    title: "Hospice: Stage One",
+    text: `I had anticipated the ride in the ambulance, likely the final journey
+And thus it was …
 
-And the next stanza goes here.`,
-    author: "Paula Coonerty",
-    backstory: `MAYBE WE LET THIS SPEAK FOR ITSELF? I.E. NO BACKSTORY ETC`
+I imagined the arrival, an open door and a welcoming smile
+And thus it was …
+
+I expected the flurry of activities to settle me in, and sort the layer of death administration
+And thus it was …
+
+What I had not foreseen was the sinking into quietness after hospital:
+the ability to sit in silence,
+the possibility of holding onto calm, 
+and being able to say: “this is shit and I don’t want to die”
+and 
+“I am ready”
+and 
+for both to be true.
+`,
+    author: "",
+    backstory: `Written following admission to St Peter’s Hospice after my Oncology and Pallative care teams at BHOC concluded that I was ‘end-of-life’ with 4-6 weeks to live due to the blocked bowel symptoms resulting from my ovarian cancer. I hope it captures the mixture of ordinary actions and activities that resulted from my arrival at the hospice but also the dangling mixture that comes from my mind struggling to understand which aspect of the bauble of dying (or diamond) I’m coping with, or at peace with, at any given moment. While I might claim to be ready I sure as hell don’t want to die as I’m fabulous and have much more to give and enjoy. On the other hand, I may be ready to go unto the good night with some good grace but that’s the champagne and you’ve caught me at a good moment …!`,
+    category: "end-suite"
+  },
+  {
+    title: "Hospice: First Day",
+    text: `Woke suddenly
+into quiet and calm.
+Weight lifted:
+When would you like your meds?
+Anything else?
+Smiles, kindness
+for you and visitors too,
+Nothing too much bother.
+
+A little overwhelming
+after NHS, this 4*
+hotel service.
+We agreed all should receive this;
+But then remember
+the only reason I am in this glorious position
+is that I’m DYING of cancer:
+<i>cashing</i> in my <i>chips</i> is <i>favouring</i> the <i>house</i>.
+`,
+    author: "",
+    backstory: `Began as a small piece to capture the difference between the NHS and the hospice and the peek through being the level of staffing and the ability to provide individualised care, predicated on time available to a nurse to engage with their patient. Then it moves on to remind us that hospice care is based on the extremity, death, and in dying I’m helping the whole system. Go me, out of sight, out of mind …`,
+    category: "end-suite"
+  },
+  {
+    title: "Hospice: Prosaic",
+    text: `Waking in a hospice bed
+Surrounded by people to keep me safe
+Taking my tablets, having a wee
+Not feeling safe till you appear.
+`,
+    author: "",
+    backstory: `Short little poem that says that hospice care is great but my total safety is in Sarah, in her I repose.`,
+    category: "end-suite"
+  },
+  {
+    title: "Hospice, Stage One Revisited: Paula Interruptum ",
+    text: `I had anticipated the ride in the ambulance, likely the final journey,
+I imagined the arrival, an open door and a welcoming smile,
+I expected the flurry of activities to settle me in, and sort the layer of death administration
+and thus it was …
+
+What I had not foreseen was the uncertainty of juggling 4-6 weeks end-of-life care and death
+And the rollercoaster of it being shorter or longer.
+There was a timeline, and the readiness flowed from a contractual underpinning: 
+now we were back to square one and the readiness is undermined.
+`,
+    author: "",
+    backstory: `(Re) written following the plateauing of symptoms in St Peter’s Hospice meaning the question of the anticipated ‘end-of-life’ of 4-6 weeks, falling open again. I felt I had literally interrupted my own schedule of death! The question was therefore was the rollercoaster less or more predictable? The ‘not-foreseen’ were more so …`,
+    category: "end-suite"
+  },
+  {
+    title: "Vegetable Medley",
+    text: `We are broccoli and potatoes
+
+
+You are broccoli
+I am potatoes
+
+You love eating green things with gusto
+I love eating beige things with calmness
+
+Together we are broccoli and potatoes
+
+Carrots would give us the Irish flag
+But what from the earth would give us the Union Jack?
+`,
+    author: "",
+    backstory: `A light-hearted poem that describes a difference in culinary preferences between Sarah and I and implies a difference in life values as well! The answer to the question lies open at the end …`,
+    category: "end-suite"
+  },
+  {
+    title: "Instructions from a dying lady",
+    text: `When pressed to try
+Something new to taste:
+Go for it
+(or go for it as long
+as your nerves hold out),
+you’ll not have another chance.
+Equally stop when you want, 
+As your body or mind
+Is too precious
+To just carry on.
+
+Contemplate that your end is nigh;
+Try to peep over the caesura that divides, at least.
+
+Consider the stars and
+What they may stand for:
+The Ancient Greeks saw
+Live, immortal beings
+Meddling with human agency,
+Often to tragic effect.
+We see scientific phenomena
+That may be measured, weighed 
+And found wanting
+Or wondrous.
+
+Contemplate that your end is nigh;
+Try to peep over the celestial caesura that divides, at least.
+`,
+    author: "",
+    backstory: `This poem looks to conflate the individual ability to make choices and try new things with the larger universal question of where choice lies. The chorus reminds us that regardless of where we think agency lies, we should seek to try and understand the gap that divides.`,
+    category: "end-suite"
+  },
+  {
+    title: "Champagne",
+    text: `Rinsed in champagne,
+A befuddled thought
+Lingers on the tongue,
+Being slowly washed
+By a tumbling mood …
+`,
+    author: "",
+    backstory: `Mixing the reality of family evening champagne parties in the hospice, and the metaphor of a machine tumbling a befuddled thought through its processes, but the effect lingers... `,
+    category: "end-suite"
+  },
+  {
+    title: "Hospice Bed: Steady and Ready",
+    text: `Let’s puddle,
+Let’s muddle,
+Let’s fuddle:
+Lest the keg isn’t steady.
+
+Let’s huddle,
+Let’s snuggle,
+Let’s cuddle:
+Lest the bed isn’t ready.
+`,
+    author: "",
+    backstory: `I was determined to create a poem from ‘huddle, snuggle and cuddle’ in honour of the bed in the hospice room and I forced these three words to appear in various combinations in increasingly cringeworthy selections… I therefore try and draw attention away from them by throwing a different set of three words together that are even more cringeworthy… `,
+    category: "end-suite"
+  },
+  {
+    title: "Sparkles",
+    text: `There have been sparkles in my brain,
+Castles of stars casting earthwards,
+Small stars, seeking sparkles in return
+for sparkling stars, for fun and mischief.
+`,
+    author: "",
+    backstory: `Again, I was determined to create a poem called ‘sparkles’ as that has been a word hovering around both in my conversations with doctors and describing my approach to life (and clothes!). The former refers to my attempt to describe what I and the doctors think is a side effect of morphine and looks like a light, white light spraying towards me. I think it looks like the opening credits of a Disney movie. It lasts a few seconds, isn’t distracting or distressing, and is a pleasant enough manifestation of a side effect/manifestation. Sparkles are what my new shoes and socks feature heavily on – hurrah for the ability to buy and enjoy sparkles at will. I enjoy turning what might be ominous into little explosions of joy, coming towards me but dissipating into little harmless puffs of bright light. I like that my returning sparkles are merely adding to the gaiety of nations, literally, as the more sparkles and stars there are the more people can see them, or not literally of course, because my brain is generating more internalised sparkles with no one but myself able to see them … the ultimate in figurative thinking …`,
+    category: "end-suite"
+  },
+  {
+    title: "",
+    text: ``,
+    author: "",
+    backstory: ``,
+    category: "end-suite"
   }
 ];

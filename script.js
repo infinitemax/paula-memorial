@@ -239,7 +239,9 @@ function escapeHtml(value) {
     .replaceAll("&lt;em&gt;", "<em>")
     .replaceAll("&lt;/em&gt;", "</em>")
     .replaceAll("&lt;strong&gt;", "<strong>")
-    .replaceAll("&lt;/strong&gt;", "</strong>");
+    .replaceAll("&lt;/strong&gt;", "</strong>")
+    .replaceAll("&lt;u&gt;", "<u>")
+    .replaceAll("&lt;/u&gt;", "</u>");
 }
 
 
@@ -353,39 +355,74 @@ if (
 // Paula's poetry
 
 
+
 const paulasPoetryList = document.querySelector("#paulas-poetry-list");
 
 if (paulasPoetryList) {
-  paulasPoems.forEach((poem) => {
-    const article = document.createElement("article");
-    article.className = "poem";
 
-    article.innerHTML = `
-      <div class="poem-main">
-        <h3>${escapeHtml(poem.title)}</h3>
+  paulaPoemsCategories.forEach((category) => {
 
-        <div class="poem-text">
-          ${formatPoem(poem.text)}
-        </div>
+    // Create category section
+    const section = document.createElement("div");
+    section.className = "poem-category";
 
-        ${poem.author
-        ? `<!--<p class="byline">— ${escapeHtml(poem.author)}</p>-->`
+    section.innerHTML = `
+      <div class="section-heading">
+        <h2 class="poem-category-title">${escapeHtml(category.title)}</h2>
+        ${category.description
+        ? `<p>${escapeHtml(category.description)}</p>`
         : ""
       }
       </div>
-       ${poem.backstory
-        ? `
-          <div class="poem-backstory">
-            <!-- <h3>Backstory</h3> -->
-            <div class="backstory-text">
-              ${formatPoem(poem.backstory)}
-            </div>
-          </div>
-        `
-        : ""
-      }
     `;
 
-    paulasPoetryList.appendChild(article);
+    // Find poems belonging to this category
+    const categoryPoems = paulasPoems.filter(
+      (poem) => poem.category === category.id
+    );
+
+    // Render each poem
+    categoryPoems.forEach((poem) => {
+
+      const article = document.createElement("article");
+      article.className = "poem";
+
+      article.innerHTML = `
+        <div class="poem-main">
+          <h3>${escapeHtml(poem.title)}</h3>
+
+          <div class="poem-text">
+            ${formatPoem(poem.text)}
+          </div>
+
+          ${poem.author
+          ? `<p class="byline">— ${escapeHtml(poem.author)}</p>`
+          : ""
+        }
+        </div>
+
+        ${poem.backstory
+          ? `
+            <div class="poem-backstory">
+              <!-- <h3>Backstory</h3>-->
+              <div class="backstory-text">
+                ${formatPoem(poem.backstory)}
+              </div>
+            </div>
+          `
+          : ""
+        }
+      `;
+
+      section.appendChild(article);
+
+    });
+
+    // Add completed category to page
+    if (categoryPoems.length > 0) {
+      paulasPoetryList.appendChild(section);
+    }
+
   });
+
 }
